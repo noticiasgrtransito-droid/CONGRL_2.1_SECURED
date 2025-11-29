@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>CON - Central Operacional News (CON)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; connect-src 'self' https: data:;">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <h1>CON - Central Operacional News <span class="alert-badge" title="alertas"></span></h1>
+      <div class="controls">
+        <button id="refreshBtn">Atualizar</button>
+        <button id="fontesBtn">Fontes</button>
+        <button id="fontesBuscaBtn">Fontes de Busca</button>
+        <button id="csvBtn">Exportar CSV</button>
+        <button id="pdfBtn">Exportar PDF</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="left">
+        <!-- Login placeholder: overlay aparecerá (nenhuma credencial visível no HTML) -->
+        <div id="loginPlaceholder"></div>
+
+        <div id="filters" class="card">
+          <select id="roadFilter"><option value="">Todas as Rodovias</option></select>
+          <input id="qSearch" placeholder="Pesquisar...">
+        </div>
+
+        <div id="newsList"></div>
+      </section>
+
+      <aside class="right">
+        <div class="card weather"><h3>Previsão — São Paulo</h3><div id="weather">Carregando...</div></div>
+        <div class="card concessionarias"><h3>Concessionária</h3><div id="concessList">Carregando...</div></div>
+        <div class="card phones"><h3>Telefones úteis</h3><div id="phonesList">0800 - ...</div></div>
+        <div class="card" id="alertsCard"><h3>Alertas (CAD)</h3><div id="alertsCad">Carregando alertas...</div></div>
+      </aside>
+    </main>
+
+    <footer class="footer">TORRES - Central Operacional News (CON)</footer>
+  </div>
+
+  <!-- Modal: Fontes -->
+  <div id="fontesModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <h3>Fontes</h3>
+      <div id="fontesList"></div>
+      <button class="btn-close" data-for="fontesModal">Fechar</button>
+    </div>
+  </div>
+
+  <!-- Modal: Fontes de Busca -->
+  <div id="fontesBuscaModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <h3>Fontes de Busca</h3>
+      <div id="fontesBuscaList"></div>
+      <button class="btn-close" data-for="fontesBuscaModal">Fechar</button>
+    </div>
+  </div>
+
+  <script src="assets/app_v6.1.js"></script>
+</body>
+</html>

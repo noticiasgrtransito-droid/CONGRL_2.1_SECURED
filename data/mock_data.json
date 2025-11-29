@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Acidente - exemplo",
+    "pubDate": "2025-11-01T10:00:00Z",
+    "link": "https://example.com/1",
+    "type": "Acidente",
+    "rodovia": "BR-116",
+    "regiao": "SP",
+    "snippet": "Exemplo de notícia"
+  },
+  {
+    "title": "Obra - exemplo",
+    "pubDate": "2025-11-01T11:00:00Z",
+    "link": "https://example.com/2",
+    "type": "Interdição",
+    "rodovia": "Régis Bittencourt",
+    "regiao": "SP",
+    "snippet": "Obras programadas"
+  }
+]
